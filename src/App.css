@@ -1,0 +1,179 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Roboto:wght@100&display=swap");
+
+html,
+body {
+  font-family: "Caveat", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+.headerMain {
+  background-color: black;
+  color: white;
+}
+.block {
+  width: 300px;
+  height: 300px;
+  background-color: inherit;
+}
+.img_main {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.btnMain {
+  cursor: pointer;
+  background: black;
+  color: white;
+  padding: 20px;
+  font-size: 20px;
+  border-top-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+.link:hover {
+  text-decoration: none;
+}
+.mainBlock {
+  padding-top: 120px;
+}
+.footer {
+  background: black;
+  width: 100%;
+  color: white;
+  padding: 25px;
+  font-size: 20px;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}
+.padd {
+  padding-bottom: 160px;
+}
+.product_img {
+  height: 70px;
+  width: 70px;
+}
+.f-size {
+  font-size: 18px;
+}
+.productImg_con {
+  height: 500px;
+  width: auto;
+}
+.bars {
+  font-size: 30px;
+  cursor: pointer;
+}
+.barss {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 30px;
+  cursor: pointer;
+}
+.leftArrow {
+  font-size: 30px;
+  cursor: pointer;
+}
+.slider {
+  color: white;
+  width: 60%;
+  height: 100vh;
+  background-color: black;
+  position: fixed;
+  right: 0;
+  top: 0;
+  transition: 1s;
+}
+.x_mark {
+  position: absolute;
+  right: 20px;
+  font-size: 30px;
+  top: 20px;
+  cursor: pointer;
+}
+.slider_margin {
+  margin-right: -500px;
+}
+.slider_btn {
+  position: absolute;
+  top: 17%;
+  left: 25px;
+  width: 80%;
+  cursor: pointer;
+  background: white;
+  color: black;
+  padding: 5px;
+  font-size: 15px;
+  border-top-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+.contact_btn {
+  top: 25%;
+}
+.line {
+  background-color: white;
+  margin-top: 243px;
+  height: 1px;
+  width: 90%;
+}
+.fa-facebook {
+  top: 39%;
+  font-size: 35px;
+  position: absolute;
+  left: 10%;
+}
+.fa-instagram {
+  top: 39%;
+  font-size: 35px;
+  position: absolute;
+  left: 35%;
+}
+.links-text {
+  left: 10%;
+  font-size: 15px;
+  position: absolute;
+}
+.slider_footer {
+  position: absolute;
+  left: 20px;
+  bottom: 15px;
+  font-size: 15px;
+}
+.uncomfortable-resolution {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #ffe5e5;
+  color: #a00;
+  font-size: 1.5rem;
+  text-align: center;
+  padding: 2rem;
+}
+.link_black {
+  color: black;
+}
+.link_black:hover {
+  color: black;
+}
+.text_bold {
+  font-weight: bold;
+}
+.pad_bot {
+  padding-bottom: 100px;
+}
+.link_white {
+  color: white;
+}
+.link_white:hover {
+  color: white;
+}
+.f-size-dubai {
+  font-size: 23px;
+}
