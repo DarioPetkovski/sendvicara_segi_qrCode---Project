@@ -23,6 +23,7 @@ import SkubiDuFivty from "./components/SkubiDu/SkubiDuFivty";
 import SkubiDuZero from "./components/SkubiDu/SkubiDuZero";
 import Burgeri from "./components/Burgeri/Burgeri";
 import Contacts from "./components/Contacts/Contacts";
+import DubaiParents from "./components/Dubai/DubaiParents";
 
 function App() {
   const width = UseWindowWidth();
@@ -55,6 +56,7 @@ function App() {
           <Route path="/skubi du fourtyFive" element={<SkubiDuFourtyFive />} />
           <Route path="/skubi du fivty" element={<SkubiDuFivty />} />
           <Route path="/dubai games" element={<Dubai />} />
+          <Route path="/dubai games parents" element={<DubaiParents />} />
           <Route path="/sendvicara segi" element={<Segi />} />
           <Route path="/sendvicara segi/daski" element={<Daske />} />
           <Route path="/sendvicara segi/pici" element={<Pice />} />

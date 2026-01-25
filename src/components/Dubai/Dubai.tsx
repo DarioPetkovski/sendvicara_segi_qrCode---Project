@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import Header from "../header/Header";
 
 function Dubai() {
@@ -31,7 +32,7 @@ function Dubai() {
           <li>Сокови газирани, негазирани и коктели</li>
         </ul>
       </div>
-      <div className="pb-5">
+      <div>
         <h3>40 деца:</h3>
         <h4>2h..........................10000 ден.</h4>
         <h4>3h..........................12000 ден.</h4>
@@ -43,6 +44,13 @@ function Dubai() {
           </li>
           <li>Сокови газирани, негазирани и коктели</li>
         </ul>
+        <div className="text-center pb-5 f-size-dubai">
+          <h2>
+            <Link className="link_black" to={"/dubai games parents"}>
+              <i className="fa-solid fa-circle-arrow-right"></i>
+            </Link>
+          </h2>
+        </div>
       </div>
     </div>
   );
