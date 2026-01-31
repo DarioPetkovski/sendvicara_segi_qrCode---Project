@@ -30,11 +30,11 @@ function DubaiParents() {
             <li>Пиење: безалкохолно и алкохолно</li>
           </ul>
           <div className="text-center">
-            <h2>
+            <h1 className="pb-2">
               <Link className="link_black" to={"/dubai games"}>
                 <i className="fa-solid fa-circle-arrow-left"></i>
               </Link>
-            </h2>
+            </h1>
           </div>
         </div>
       </div>

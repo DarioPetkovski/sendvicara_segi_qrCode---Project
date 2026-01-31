@@ -5,8 +5,8 @@ function MainPage() {
   const [slider, setSlider] = useState(false);
   return (
     <div>
-      <div className="pt-3 pb-3 m-0 text-center headerMain position-relative">
-        <h2 className="m-0">МЕНИ</h2>
+      <div className="pt-3 pb-3 m-0 text-center headerMain d-flex justify-content-center align-items-center">
+        <h1 className="d-flex align-items-center">МЕНИ</h1>
         <i
           onClick={() => setSlider(true)}
           className="fa-solid fa-bars barss"
@@ -42,19 +42,13 @@ function MainPage() {
         >
           <i className="fa-brands fa-instagram"></i>
         </a>
-        <small className="slider_footer">
-          CopyRight &copy; 2025 dariopetkovski2@yahoo.com
-        </small>
       </div>
       <div>
         <div className="mainBlock d-flex justify-content-center">
           <ul className="padd pl-0">
-            <small className="m-0">
-              Избери мени и кликни!!!
-              <Link className="link" to={"skubi du no parents"}>
-                <li className="w-100 btnMain text-center">СКУБИ ДУ</li>
-              </Link>
-            </small>
+            <Link className="link" to={"skubi du no parents"}>
+              <li className="w-100 btnMain text-center">СКУБИ ДУ</li>
+            </Link>
             <Link className="link" to={"sendvicara segi"}>
               <li className="w-100 btnMain mt-5 text-center">
                 СЕНДВИЧАРА ШЕГИ

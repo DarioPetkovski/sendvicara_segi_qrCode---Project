@@ -10,7 +10,8 @@ function GetProductByID({ props }: { props: TypeInterface[] }) {
       <div className="w-100">
         <Header props={product?.name} />
       </div>
-      <div className="productImg_con mt-5 mb-3">
+      <h1 className="mt-4">{product?.price}</h1>
+      <div className="productImg_con mt-3 mb-3">
         <img className="w-100 h-100" src={product?.img} alt="" />
       </div>
       <ul className="pl-0 text-left">

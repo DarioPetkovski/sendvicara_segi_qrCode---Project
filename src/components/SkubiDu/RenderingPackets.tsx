@@ -72,8 +72,8 @@ function RenderingPackets({
         <li>
           ТОПЛА ДАСКА-ПОСЕБНО СКАРА
           <p className="text-right mb-0">
-            Сезонска,Шопска,Грчка.{kolicina}X{kolicina}..{kolicina}X{kolicina}
-            ..{kolicina}X{kolicina}.{toplaDaskaPosebnoSkarasalata2}
+            Сезонска,Шопска,Грчка......{kolicina}X{kolicina}x{kolicina}
+            .......{toplaDaskaPosebnoSkarasalata2}
             ден. {toplaDaskaPosebnoSkarasalata3}ден.
           </p>
         </li>

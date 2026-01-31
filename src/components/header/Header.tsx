@@ -47,9 +47,6 @@ function Header({ props }: { props: string | undefined }) {
         >
           <i className="fa-brands fa-instagram"></i>
         </a>
-        <small className="slider_footer text-left">
-          CopyRight &copy; 2025 dariopetkovski2@yahoo.com
-        </small>
       </div>
     </div>
   );

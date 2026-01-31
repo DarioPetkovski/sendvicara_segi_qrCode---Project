@@ -45,11 +45,11 @@ function Dubai() {
           <li>Сокови газирани, негазирани и коктели</li>
         </ul>
         <div className="text-center pb-5 f-size-dubai">
-          <h2>
+          <h1 className="pb-2">
             <Link className="link_black" to={"/dubai games parents"}>
               <i className="fa-solid fa-circle-arrow-right"></i>
             </Link>
-          </h2>
+          </h1>
         </div>
       </div>
     </div>

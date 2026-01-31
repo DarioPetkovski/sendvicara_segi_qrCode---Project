@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 
 function SkubiDuZero() {
   return (
-    <div className="pb-5">
+    <div className="pb-5 text_bold">
       <Header props="Скуби Ду Пакети" />
       <h1 className="text-center">Пакет без родители прослава само за деца </h1>
       <ul>
